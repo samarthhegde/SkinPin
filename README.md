@@ -14,7 +14,7 @@ https://devpost.com/software/skinpin
 - Symptom input via text
 - Voice symptom capture (speech-to-text)
 - ZETIC Melange on-device model inference (when token/model key are configured)
-- 23 Different Skin Conditions Trained
+- 39 Different Skin Conditions Trained
 - Runs FULLY offline with Airplane Mode turned on
 - Multi-agent local reasoning pipeline:
   - Vision agent (prototype signal)
